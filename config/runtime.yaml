@@ -3,7 +3,7 @@ project:
   root: /content/ticketrouter
 
 github:
-  repository: https://github.com/scott2srikanth1/ticketrouter
+  repository: https://github.com/veliminetimeenakshi-ai/TicketRouter_EL_Meenakshi
   branch: main
 
 services:
